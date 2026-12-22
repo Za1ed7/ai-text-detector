@@ -1,5 +1,9 @@
 # AI Text Detector
 
+[![Tests](https://github.com/Za1ed7/ai-text-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/ai-text-detector/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/ai-text-detector?label=license)](https://github.com/Za1ed7/ai-text-detector/blob/main/LICENSE)
+
 **Author:** `Za1ed7`
 **Project type:** Educational machine-learning prototype
 **Language:** Python
